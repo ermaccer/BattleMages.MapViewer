@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BattleMages.MapViewer", "BattleMages.MapViewer\BattleMages.MapViewer.vcxproj", "{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Debug|x64.ActiveCfg = Debug|Win32
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Debug|x86.ActiveCfg = Debug|Win32
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Debug|x86.Build.0 = Debug|Win32
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Release|x64.ActiveCfg = Release|Win32
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Release|x86.ActiveCfg = Release|Win32
+		{FFAB7E00-9DD6-4855-A1D3-3763B6B54996}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {462DE738-4D2F-423F-85D3-689402543F79}
+	EndGlobalSection
+EndGlobal
